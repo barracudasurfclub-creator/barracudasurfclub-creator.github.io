@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baracuda Surf Club | Kovalam, Chennai</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Outfit:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Outfit', sans-serif; background-color: #f0f4f2; color: #2d3e40; }
+        h1, h2 { font-family: 'Montserrat', sans-serif; }
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1502680399488-ea23e021fe44?auto=format&fit=crop&q=80&w=1200'); background-size: cover; background-position: center; }
+        .accent-green { background-color: #789c8a; }
+    </style>
+</head>
+<body>
+
+    <nav class="p-6 flex justify-between items-center bg-white shadow-sm">
+        <div class="text-2xl font-bold tracking-tighter text-[#4a6356]">BARACUDA SURF CLUB</div>
+        <a href="https://wa.me/918248207605" class="accent-green text-white px-5 py-2 rounded-full font-semibold">Book a Session</a>
+    </nav>
+
+    <header class="hero-gradient h-[80vh] flex items-center justify-center text-center text-white px-4">
+        <div>
+            <h1 class="text-5xl md:text-7xl mb-4 uppercase">Catch Your First Wave</h1>
+            <p class="text-xl md:text-2xl font-light mb-8">ISA-Certified Instruction at Kovalam Blue Flag Beach</p>
+            <div class="flex gap-4 justify-center">
+                <a href="#lessons" class="bg-white text-[#4a6356] px-8 py-3 rounded-md font-bold hover:bg-gray-100 transition">View Lessons</a>
+                <a href="https://wa.me/918248207605" class="border-2 border-white px-8 py-3 rounded-md font-bold hover:bg-white hover:text-black transition">WhatsApp Us</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-16 px-8 max-w-6xl mx-auto grid md:grid-cols-3 gap-12 text-center">
+        <div>
+            <div class="text-4xl mb-4 text-[#789c8a]">⭐ 5.0</div>
+            <h3 class="font-bold text-xl mb-2">Top Rated</h3>
+            <p class="text-gray-600">Chennai's best-rated surf experience on Google and Justdial.</p>
+        </div>
+        <div>
+            <div class="text-4xl mb-4 text-[#789c8a]">🏄‍♂️ ISA</div>
+            <h3 class="font-bold text-xl mb-2">Expert Coaches</h3>
+            <p class="text-gray-600">International Surfing Association certified instructors for maximum safety.</p>
+        </div>
+        <div>
+            <div class="text-4xl mb-4 text-[#789c8a]">🌊 Local</div>
+            <h3 class="font-bold text-xl mb-2">Kovalam Experts</h3>
+            <p class="text-gray-600">We know the tides and sandbanks better than anyone else.</p>
+        </div>
+    </section>
+
+    <section id="lessons" class="bg-white py-20 px-8">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center underline decoration-[#789c8a]">Our Surf Programs</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="border p-6 rounded-xl hover:shadow-lg transition">
+                    <h3 class="text-2xl font-bold mb-2">Discovery Session</h3>
+                    <p class="text-gray-500 mb-4">Perfect for first-timers. 90 mins of fun.</p>
+                    <div class="text-3xl font-bold text-[#4a6356] mb-6">₹1,500 <span class="text-sm font-normal text-gray-400">/ person</span></div>
+                    <a href="https://wa.me/918248207605" class="block text-center border-2 border-[#789c8a] text-[#789c8a] py-2 rounded-md font-bold">Inquire Now</a>
+                </div>
+                <div class="border p-6 rounded-xl hover:shadow-lg transition">
+                    <h3 class="text-2xl font-bold mb-2">5-Day Intensive</h3>
+                    <p class="text-gray-500 mb-4">Go from beginner to independent surfer.</p>
+                    <div class="text-3xl font-bold text-[#4a6356] mb-6">₹7,000 <span class="text-sm font-normal text-gray-400">/ person</span></div>
+                    <a href="https://wa.me/918248207605" class="block text-center border-2 border-[#789c8a] text-[#789c8a] py-2 rounded-md font-bold">Book Week</a>
+                </div>
+                <div class="border p-6 rounded-xl hover:shadow-lg transition">
+                    <h3 class="text-2xl font-bold mb-2">Board Rentals</h3>
+                    <p class="text-gray-500 mb-4">Foamies and Hardboards available.</p>
+                    <div class="text-3xl font-bold text-[#4a6356] mb-6">₹500 <span class="text-sm font-normal text-gray-400">/ hour</span></div>
+                    <a href="https://wa.me/918248207605" class="block text-center border-2 border-[#789c8a] text-[#789c8a] py-2 rounded-md font-bold">Check Availability</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#2d3e40] text-white py-12 text-center">
+        <p class="mb-4">Baracuda Surf Club | Kovalam Beach, Chennai</p>
+        <p class="text-gray-400 text-sm">© 2026 Baracuda Surf Club. Keep the ocean clean. 🌊</p>
+    </footer>
+
+</body>
+</html>
